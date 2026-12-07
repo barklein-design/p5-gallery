@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101418">
+  <title>On Empty — Los Santos Parking Hustle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="game-shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">Ø</span><span>ON EMPTY</span><span class="edition">PARKING HUSTLE</span></div>
+      <div class="top-meta"><span class="live-dot"></span><span id="connection-state">LOCAL BUILD</span><span class="divider"></span><span>LOS SANTOS · NIGHT SHIFT</span></div>
+    </header>
+
+    <section class="game-layout">
+      <div class="canvas-wrap">
+        <div id="p5-stage"></div>
+        <div class="scene-shade"></div>
+        <div class="map-card"><span class="map-north">N ↑</span><div class="mini-map"><i class="route-line"></i><i class="you-dot"></i><i class="dest-pin">◆</i><i class="spot-pin">P</i></div><div class="map-caption">VESPUCCI · HARBOR DISTRICT</div></div>
+        <div class="objective-card"><span class="objective-kicker" id="objective-kicker">NIGHT SHIFT · LOS SANTOS</span><strong id="objective-title">Find a way to stay afloat.</strong><span id="objective-subtitle">A city that charges you for every minute.</span></div>
+        <div class="world-hint" id="world-hint"><kbd>W A S D</kbd> DRIVE <span>·</span> <kbd>E</kbd> TRY NEARBY SPACE</div>
+        <div class="bottom-hud">
+          <div><span class="hud-icon cash-icon">$</span><span><small>WALLET</small><strong id="wallet">$140</strong></span></div>
+          <div><span class="hud-icon clock-icon">◷</span><span><small>SHIFT CLOCK</small><strong id="shift-time">18:00</strong></span></div>
+          <div><span class="hud-icon car-icon">▰</span><span><small>YOUR RIDE</small><strong id="vehicle-label">DINKA BLISTA</strong></span></div>
+          <div><span class="hud-icon job-icon">▤</span><span><small>DELIVERIES</small><strong id="jobs-done">00</strong></span></div>
+        </div>
+        <div class="toast" id="toast" aria-live="polite"></div>
+      </div>
+
+      <aside class="side-panel">
+        <div class="panel-scroll">
+          <div class="eyebrow" id="phase-label">CAREER MODE · 01</div>
+          <div class="panel-heading"><h1 id="headline">The meter<br>is running.</h1><span class="chapter-mark" id="chapter-mark">01</span></div>
+          <p id="body-copy">Take delivery jobs, make your parking calls, and keep enough cash to make it to tomorrow.</p>
+          <div class="job-card" id="job-card">
+            <div class="job-top"><span class="job-tag">AVAILABLE CONTRACT</span><span id="job-distance">0.8 MI</span></div>
+            <h2 id="job-title">Market district drop</h2>
+            <div class="job-stats"><div><small>PAY</small><b id="job-pay">$115</b></div><div><small>DEADLINE</small><b id="job-deadline">12 MIN</b></div><div><small>ZONE</small><b id="job-zone">VESPUCCI</b></div></div>
+          </div>
+          <div class="action-area" id="actions"></div>
+          <div class="decision-note" id="decision-note"></div>
+          <div class="research-note" id="research-note"><span class="privacy-mark">◉</span><span>Research mode records anonymous game choices after you agree. No name, email, location or contacts are collected.</span></div>
+        </div>
+        <div class="panel-footer"><span id="save-status">NOT SAVED</span><span>ON EMPTY · BUILD 02</span></div>
+      </aside>
+    </section>
+    <footer><span>VESPUCCI BEACH · 11:42 PM</span><span>AN ORIGINAL PARKING STRATEGY GAME</span><span>ARROWS / WASD TO DRIVE</span></footer>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.3/p5.min.js"></script>
+  <script src="config.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
